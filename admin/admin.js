@@ -1,3 +1,4 @@
+if(!window.$&&window.jQuery)window.$=window.jQuery; if(window.parent&&!window.parent.$&&window.$)window.parent.$=window.$;
 const namespace = 'mercury.' + instance,
     namespaceLen = namespace.length;
 let devices = [];
